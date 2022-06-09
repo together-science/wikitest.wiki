@@ -6,4 +6,4 @@ Here are some important links!
 
 Here are some dope and cool images (feel free to screenshot)
 
-![Math! Oh my god](http://sms.ssd6.org/files/2016/08/math-768x548.jpg)
+![Math, Oh my god](https://sms.ssd6.org/files/2016/08/math-768x548.jpg)
